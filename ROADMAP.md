@@ -1,36 +1,27 @@
 # Roadmap
 
-This roadmap describes intended work; items are not claims of completed functionality.
+## MVP foundation
+- [x] TypeScript scaffold and provider contract
+- [x] OpenAI, Anthropic, and Gemini HTTP adapters
+- [x] Parallel independent consultation
+- [x] Optional peer-review round
+- [x] Browser UI and JSON API
+- [x] Mock mode without API keys
+- [x] Basic tests and CI workflow
+- [ ] Run CI in GitHub and resolve any environment-specific failures
 
-## Phase 0 — Foundation
-- [x] TypeScript project scaffold
-- [x] Provider contract
-- [x] Parallel consultation orchestration
-- [x] Local mock provider and CLI
-- [ ] Automated tests and CI
+## Next: production readiness
+- [ ] Structured output schemas and robust synthesis model
+- [ ] Citation extraction and source verification
+- [ ] Persistent conversation history and export
+- [ ] Authentication, sessions, and workspace isolation
+- [ ] Rate limits, request quotas, cost tracking, and provider timeouts
+- [ ] Streaming responses and cancellation
+- [ ] Deployment configuration and monitoring
+- [ ] Security review and threat model
 
-## Phase 1 — Real model providers
-- [ ] OpenAI adapter
-- [ ] Anthropic adapter
-- [ ] Google model adapter
-- [ ] Timeouts, retries, rate limits, and cost tracking
-- [ ] Secure configuration and provider health reporting
-
-## Phase 2 — Deliberation and synthesis
-- [ ] Independent first-round answers
-- [ ] Structured peer review
-- [ ] Agreement and disagreement extraction
-- [ ] Evidence and citation tracking
-- [ ] Final synthesis with uncertainty labels
-
-## Phase 3 — Product experience
-- [ ] Web interface
-- [ ] Conversation history and export
-- [ ] Provider/model selection
-- [ ] User accounts and workspace settings
-
-## Phase 4 — Reliability and release
-- [ ] Automated test suite and CI
-- [ ] Observability and audit events
-- [ ] Security review
-- [ ] Deployment documentation
+## Later
+- [ ] Model selection and per-round configuration in UI
+- [ ] Provider fallback and retry policy
+- [ ] Tool calling and retrieval integrations
+- [ ] Team workspaces and role-based access
